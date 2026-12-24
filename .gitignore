@@ -1,0 +1,9 @@
+.venv*/
+var/
+__pycache__/
+.qf/
+.env
+*.zip
+.DS_Store
+artifacts/
+spark-warehouse/
